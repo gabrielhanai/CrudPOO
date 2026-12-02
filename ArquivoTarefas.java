@@ -1,7 +1,3 @@
-package POO.persistencia;
-
-import POO.Tarefa;
-
 import java.io.IOException;
 import java.nio.charset.StandardCharsets;
 import java.nio.file.Files;
@@ -29,10 +25,11 @@ public class ArquivoTarefas {
         this.caminho = Paths.get(nomeArquivo);
     }
 
-        // Caminho completo do arquivo (útil para saber onde ele está sendo gravado)
+    // Caminho completo do arquivo (útil para saber onde ele está sendo gravado)
     public String getCaminhoAbsoluto() {
         return caminho.toAbsolutePath().toString();
     }
+
     // Lê o arquivo e devolve a lista de tarefas (lista vazia se o arquivo ainda não existe)
     public List<Tarefa> carregar() throws IOException {
         List<Tarefa> tarefas = new ArrayList<>();

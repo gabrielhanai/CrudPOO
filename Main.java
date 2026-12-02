@@ -2,8 +2,6 @@
 // PARTE 1 DO TRABALHO SEM INTERFACE E BANCO DE DADOS
 // PARTE 1 DO TRABALHO SEM INTERFACE E BANCO DE DADOS
 
-package POO;
-
 import java.time.LocalDate;
 import java.time.format.DateTimeFormatter;
 import java.time.format.DateTimeParseException;

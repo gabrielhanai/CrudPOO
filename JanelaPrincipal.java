@@ -1,7 +1,3 @@
-package POO;
-
-import POO.persistencia.ArquivoTarefas;
-
 import javax.swing.*;
 import javax.swing.table.DefaultTableModel;
 import java.awt.*;
@@ -191,7 +187,7 @@ public class JanelaPrincipal extends JFrame {
         salvarTarefas();
         atualizarTabela();
         limparFormulario();
-        mostrarInfo("Tarefa cadastrada com sucesso!\nArquivo: " + arquivo.getCaminhoAbsoluto());
+        mostrarInfo("Tarefa cadastrada com sucesso!");
     }
 
     private void atualizarTarefa() {
