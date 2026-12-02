@@ -39,9 +39,3 @@ No VS Code:
   1. Abra a pasta do projeto (File > Open Folder).
   2. Abra o arquivo MainGUI.java.
   3. Clique em "Run" (acima do main) ou aperte F5.
-
-Pelo terminal (dentro da pasta "src"):
-  1. javac POO/*.java POO/persistencia/*.java
-  2. java POO.MainGUI
-
-(Main.java é a versão de console da Parte 1: java POO.Main)
